@@ -2,3 +2,4 @@
 .venv
 .vscode
 __pycache__/
+story2/submissions.db
