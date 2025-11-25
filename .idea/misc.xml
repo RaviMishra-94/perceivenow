@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Black">
+    <option name="sdkName" value="Python 3.12 (perceivenow)" />
+  </component>
+  <component name="GithubDefaultAccount">
+    <option name="defaultAccountId" value="61572a9d-11d6-4ec1-8831-e1a1ced66bbd" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.12 (perceivenow)" project-jdk-type="Python SDK" />
+</project>
